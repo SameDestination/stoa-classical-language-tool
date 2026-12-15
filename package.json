@@ -44,7 +44,7 @@
     "check": "npm run typecheck && npm run lint && npm test"
   },
   "dependencies": {
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "html2canvas": "^1.4.1",
     "jszip": "^3.10.2",
     "pdfjs-dist": "^6.5.438",
@@ -55,16 +55,16 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.70.1",
     "@eslint/js": "9.39.4",
-    "@next/eslint-plugin-next": "16.4.6",
+    "@next/eslint-plugin-next": "16.5.1",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "22.19.19",
     "@types/pdfkit": "^0.17.7",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
-    "@vitejs/plugin-rsc": "0.5.39",
+    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-rsc": "0.5.41",
     "bl": "2.2.1",
-    "electron": "^45.4.1",
+    "electron": "^45.7.0",
     "electron-builder": "26.18.0",
     "eslint": "9.39.4",
     "eslint-plugin-jsx-a11y": "6.10.2",
@@ -78,11 +78,11 @@
     "tailwindcss": "4.3.5",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.74.0",
-    "vinext": "1.4.6",
-    "vite": "8.3.8",
+    "typescript-eslint": "8.75.0",
+    "vinext": "1.4.8",
+    "vite": "8.4.2",
     "vite-plugin-singlefile": "^2.3.4",
-    "wrangler": "4.166.0"
+    "wrangler": "4.173.1"
   },
   "type": "module"
 }
